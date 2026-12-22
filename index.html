@@ -32,132 +32,108 @@
 
 <section id="ru" lang="ru">
 <h1>Политика конфиденциальности игры «Двор в пробке» (Yardlock)</h1>
-<p class="meta">Редакция от 15 ноября 2026 г. (с окном оценки RuStore) Действует для версии 1.0.0 и новее.</p>
+<p class="meta">Действует для версий из RuStore и Google Play. Редакция от <time datetime="2026-12-22">22 декабря 2026 г.</time></p>
 
 <h2>1. Кто мы</h2>
-<p>Игру «Двор в пробке» (в англоязычных магазинах Yardlock, далее «Игра») разрабатывает независимый разработчик, физическое лицо, под псевдонимом ANTIDOT (далее «Разработчик»). По любым вопросам о данных пишите на <a href="mailto:antidot529contact@gmail.com">antidot529contact@gmail.com</a>.</p>
+<p>Игру «Двор в пробке» (Yardlock, далее «Игра») разрабатывает независимый разработчик под псевдонимом ANTIDOT. По вопросам обработки данных можно написать на <a href="mailto:antidot529contact@gmail.com">antidot529contact@gmail.com</a>.</p>
 
 <div class="short">
 <p><strong>Коротко</strong></p>
 <ul>
-  <li>Игра не требует регистрации и не создаёт учётных записей.</li>
-  <li>У Разработчика нет собственных серверов. Мы не получаем ваше имя, адрес электронной почты, телефон, местоположение, контакты, фотографии и другие личные данные.</li>
-  <li>Игровой прогресс хранится только на вашем устройстве.</li>
-  <li>Игра отправляет анонимную статистику через Яндекс AppMetrica (как часто и как долго играют, на каких дворах бросают): раздел 5. Её можно отключить в настройках Игры («Анонимная статистика»).</li>
-  <li>В Игре есть необязательная реклама за вознаграждение (видеоролик, который игрок смотрит по желанию, чтобы получить энергию): её показывает Яндекс Реклама (РСЯ) через свою библиотеку (SDK). Для всех игроков включён режим ограничения сбора данных детей (age restricted), геолокация выключена, рекламный идентификатор не запрашивается.</li>
-  <li>Игра может напоминать о себе обычными уведомлениями: они создаются на самом устройстве, не чаще раза в день, и отключаются в настройках Игры («Напоминания»).</li>
-  <li>Интернет нужен только для рекламы, окна оценки RuStore и статистики. Играть можно и без интернета.</li>
-  <li>Окно оценки в Игре показывает RuStore (библиотека RuStore SDK): раздел 4.</li>
-  <li>В Игре нет покупок за реальные деньги.</li>
+  <li>В Игре нет учётных записей и покупок за реальные деньги. Играть можно без интернета.</li>
+  <li>Прогресс сохраняется на устройстве. Android может включать его в резервную копию, если эта функция включена.</li>
+  <li>Яндекс Реклама показывает видео за внутриигровые награды, а AppMetrica собирает сведения о работе и использовании Игры. Порядок включения этих сервисов зависит от версии и описан в разделе 5.</li>
 </ul>
 </div>
 
-<h2>2. Данные, которые хранятся на устройстве</h2>
-<p>Для работы Игры в памяти вашего устройства сохраняются: пройденные дворы и звёзды; количество энергии; открытые страны; настройки (язык, звук, вибрация, подсказки, режим плавности, включены ли статистика и напоминания); время последнего захода (для напоминаний и восстановления энергии). Эти данные не позволяют установить личность игрока и остаются на устройстве; в анонимную статистику из них уходят только числа, перечисленные в разделе 5.</p>
-<p>Если на устройстве включено резервное копирование Android, система может сохранять эти данные в вашей учётной записи (например, Google) по своим правилам. К таким копиям Разработчик доступа не имеет.</p>
-<p>Удалить данные можно, удалив Игру или нажав «Очистить данные» в настройках Android (Приложения, Двор в пробке, Хранилище).</p>
+<h2>2. Сохранения, разрешения и напоминания</h2>
+<p>На устройстве хранятся игровой прогресс, награды, запас энергии, гараж, настройки и время последнего запуска. Android может сохранять эти данные в резервной копии по правилам системы. У разработчика нет доступа к резервной копии.</p>
+<p>Доступ к интернету и состоянию сети нужен для рекламы, аналитики и оценки в магазине. Игра не запрашивает доступ к геолокации, контактам, камере, микрофону и рекламному идентификатору Android.</p>
+<p>Напоминания создаются на устройстве. На Android 13 и новее для их показа требуется разрешение на уведомления. Отключить их можно в настройках Игры или Android.</p>
 
-<h2>3. Разрешения</h2>
-<p>Игра запрашивает доступ в интернет и к сведениям о состоянии сети (INTERNET, ACCESS_NETWORK_STATE): они нужны для загрузки и показа рекламы, для окна оценки RuStore и для отправки анонимной статистики. Игра не обращается к местоположению, контактам, камере, микрофону, файлам и рекламному идентификатору устройства (разрешение на него отключено).</p>
-<p>На Android 13 и новее Игра один раз просит разрешение показывать уведомления (POST_NOTIFICATIONS): оно нужно только для напоминаний «Двор зовёт играть» (энергия снова полная, до новой страны осталось немного звёзд, давно не заходили). Напоминания ставит на устройстве сам телефон, без сервера и без передачи данных; их не больше одного в день, не ночью, а если вы долго не заходите, они прекращаются. Отключить их можно в настройках Игры («Напоминания») или в системных настройках уведомлений; на работу Игры это не влияет.</p>
+<h2>3. Яндекс Реклама</h2>
+<p>В Игре можно добровольно посмотреть видео за внутриигровую награду, например энергию, дополнительное вращение колеса или удвоение награды сундука. Рекламный SDK может заранее загружать видео, когда реклама доступна в этой версии.</p>
+<p>Для подбора и доставки рекламы и учёта показов Яндекс Реклама может получать IP-адрес, сведения об устройстве и сети, а также информацию о показах и взаимодействии с рекламой. Игровые сохранения не используются для подбора рекламы. В обеих версиях SDK работает в режиме ограничения сбора данных о детях (age restricted), а сбор геолокации и использование рекламного идентификатора Android отключены. <a href="https://yandex.ru/legal/confidential/">Политика конфиденциальности Яндекса</a>.</p>
 
-<h2>4. Реклама</h2>
-<p>4.1. В Игре есть необязательная реклама за вознаграждение: видеоролик, который игрок смотрит только по своему желанию (кнопка «+» у счётчика энергии), чтобы получить внутриигровой бонус (+3 энергии). Кнопка появляется, только когда ролик готов. Принудительной рекламы нет.</p>
-<p>4.2. Рекламу показывает «Яндекс Реклама» (Рекламная сеть Яндекса, компания Яндекс) через свою библиотеку (SDK). Чтобы показать ролик, библиотека обращается к серверам Яндекса и, как любая рекламная библиотека, может получать технические сведения об устройстве и соединении (например, IP-адрес, модель устройства, версию Android, язык, тип сети, сведения о показе и нажатиях на рекламу). По документации Яндекса библиотека по умолчанию не собирает ваши контакты, файлы, сообщения, фото, историю браузера и точную геолокацию, а рекламный идентификатор устройства получает только при наличии соответствующего разрешения (в Игре оно отключено). Данные передаются по защищённому соединению (HTTPS). Эти сведения обрабатывает Яндекс по своим правилам, Разработчик их не получает. Политика конфиденциальности Яндекса: <a href="https://yandex.ru/legal/confidential/">yandex.ru/legal/confidential</a>.</p>
-<p>4.3. Игра подходит игрокам любого возраста, поэтому библиотека рекламы всегда работает в режиме ограничения сбора данных детей младше 13 лет (age restricted); геолокация в ней выключена, рекламный идентификатор устройства не запрашивается.</p>
-<p>4.4. Игра не передаёт рекламной сети ни ваш прогресс, ни настройки, ни какие-либо данные игрока.</p>
-<p>4.5. Окно «Оценить игру» показывает приложение RuStore через библиотеку RuStore SDK; оно появляется редко, после успешных побед, и только если на устройстве установлено приложение RuStore. Библиотека взаимодействует с приложением RuStore на вашем устройстве и может отправлять в RuStore технические сведения о своей работе. Оценку и отзыв вы оставляете в RuStore, а не в Игре; они подчиняются правилам RuStore. Игра не передаёт в RuStore ваш прогресс и настройки.</p>
+<h2>4. Аналитика AppMetrica</h2>
+<p>AppMetrica обрабатывает сведения об устройстве и версии системы, IP-адрес, технические идентификаторы, информацию о запуске и продолжительности сеансов, стабильности и сбоях. По IP-адресу сервис может определять примерный регион. Сбор точной геолокации и рекламных идентификаторов отключён.</p>
+<p>Игра отправляет в AppMetrica игровые события, например запуск, начало и результат двора, использование подсказок, просмотр рекламы и взаимодействие с напоминаниями. Эти сведения помогают разработчику находить сбои, улучшать уровни и понимать, как пользуются Игрой. Статистика сборок RuStore и Google Play поступает в отдельные приложения AppMetrica. <a href="https://appmetrica.yandex.com/docs/ru/data-security/google-data-safety">Сведения AppMetrica о сборе данных</a>.</p>
 
-<h2>5. Анонимная статистика</h2>
-<p>5.1. Игра отправляет анонимную статистику через сервис «Яндекс AppMetrica» (компания Яндекс), чтобы Разработчик понимал, как часто в Игру заходят, как долго играют и на каких дворах бросают, и мог её улучшать.</p>
-<p>5.2. Что отправляется. Технические сведения, которые AppMetrica получает сама: идентификатор устройства, созданный самой AppMetrica, IP-адрес (по нему определяется примерная география), модель устройства, версия Android, язык, версия Игры, время и длительность сеансов, сообщения о сбоях. И игровые события: запуск Игры (язык, число звёзд, режим плавности); начало, победа, поражение и уход из двора (номер двора, число ходов, длительность, число столкновений, число подсказок); перезапуск двора; использование подсказки; открытие окна энергии; показ рекламы и его результат (досмотрена или нет); прохождение обучения; ответ на запрос разрешения на уведомления и открытие Игры из напоминания; изменение настроек. В событиях только числа и короткие названия.</p>
-<p>5.3. Чего нет. Имени, адреса электронной почты, телефона, контактов, точной геолокации (она выключена), рекламного идентификатора устройства (он выключен), содержимого файлов, фотографий и сообщений.</p>
-<p>5.4. Эти сведения обрабатывает Яндекс по своим правилам: <a href="https://yandex.ru/legal/confidential/">yandex.ru/legal/confidential</a>. Разработчик видит только сводные отчёты и не может узнать по ним, кто вы.</p>
-<p>5.5. Статистика включена по умолчанию. Отключить её можно в любой момент: «Настройки», «Анонимная статистика». После отключения Игра ничего не отправляет.</p>
+<h2>5. Настройки рекламы и аналитики</h2>
+<ul>
+  <li><strong>Google Play.</strong> Игра определяет страну по коду текущей мобильной сети без GPS. В ЕЭЗ, Великобритании и Швейцарии, а также если страна неизвестна, реклама и аналитика включаются после согласия. Окно запрашивает согласие на оба сервиса. Его можно отклонить или открыть повторно в разделе «Настройки → Конфиденциальность». После отзыва игра прекращает новые запросы рекламы и отправку аналитики. За пределами этих регионов реклама и аналитика включены по умолчанию.</li>
+  <li><strong>RuStore.</strong> Реклама и аналитика доступны по умолчанию. Статистику можно отключить в настройках Игры.</li>
+</ul>
+<p>В обеих версиях за отправку аналитики отвечает переключатель «Анонимная статистика». Отключение статистики или отказ от рекламного видео не лишают доступа к игре.</p>
 
-<h2>6. Дети</h2>
-<p>Игра подходит игрокам любого возраста. Мы не собираем персональные данные детей и не передаём их третьим лицам; рекламная библиотека для всех игроков работает в режиме ограничения сбора данных детей (раздел 4), а анонимная статистика собирается без рекламных идентификаторов и геолокации и отключается в настройках (раздел 5). Если вы родитель или опекун и считаете, что данные ребёнка могли попасть к нам, напишите на <a href="mailto:antidot529contact@gmail.com">antidot529contact@gmail.com</a>.</p>
+<h2>6. Отзывы и карточка гаража</h2>
+<p>Окно оценки в сборке RuStore показывает RuStore SDK, а в сборке Google Play — Play In-App Review. Если вы оставляете оценку или отзыв, их обрабатывает соответствующий магазин по своим правилам. <a href="https://policies.google.com/privacy?hl=ru">Политика конфиденциальности Google</a>.</p>
+<p>Когда вы делитесь гаражом, Игра создаёт изображение в локальном кэше и передаёт изображение и ссылку выбранному вами приложению через меню Android.</p>
 
-<h2>7. Покупки</h2>
-<p>В Игре нет покупок за реальные деньги. Энергия восстанавливается со временем или за просмотр необязательной рекламы.</p>
+<h2>7. Возрастная аудитория</h2>
+<p>Версия Google Play рассчитана на подростков и взрослых. В обеих версиях рекламный SDK работает с ограничением сбора данных о детях, описанным в разделе 3. Если вы родитель или законный представитель и у вас есть вопрос об обработке данных ребёнка, напишите разработчику по адресу из раздела 1.</p>
 
 <h2>8. Хранение и удаление данных</h2>
-<p>Данные Игры хранятся на вашем устройстве до удаления Игры или очистки её данных. Статистика (раздел 5) обезличена: Разработчик не может связать её с конкретным человеком. Чтобы данные не отправлялись, отключите её в настройках или удалите Игру; по вопросам удаления пишите на <a href="mailto:antidot529contact@gmail.com">antidot529contact@gmail.com</a>.</p>
+<p>Сохранения и настройки остаются на устройстве до удаления Игры или очистки её данных в настройках Android. Возможные резервные копии управляются отдельно через настройки Android.</p>
+<p>Рекламные и аналитические сведения обрабатывает Яндекс. Согласно его политике, персональные данные хранятся столько, сколько требуется для целей обработки или по закону. Серверы AppMetrica могут находиться в ЕС и России. <a href="https://yandex.ru/legal/confidential/">Правила хранения данных Яндекса</a> · <a href="https://appmetrica.yandex.com/docs/ru/data-security/gdpr">Документация AppMetrica об обработке данных</a>.</p>
+<p>За доступом к данным или их удалением можно обратиться по адресу <a href="mailto:antidot529contact@gmail.com">antidot529contact@gmail.com</a>. Укажите, что запрос касается Yardlock и из какого магазина установлена Игра. Если данные обрабатывает внешний сервис, разработчик поможет определить, куда направить запрос. Отключение аналитики или отзыв согласия прекращает дальнейшую отправку соответствующих данных из Игры.</p>
 
-<h2>9. Обращения</h2>
-<p>По вопросам обработки данных пишите на <a href="mailto:antidot529contact@gmail.com">antidot529contact@gmail.com</a>. Мы ответим в срок, установленный законодательством.</p>
-
-<h2>10. Изменения политики</h2>
-<p>Мы можем обновлять эту политику. Актуальная редакция всегда доступна по этому адресу, её дата указана вверху.</p>
-
-<h2>11. Применимое право</h2>
-<p>К этой политике применяется законодательство Российской Федерации.</p>
+<h2>9. Обновления политики</h2>
+<p>Актуальная версия политики публикуется на этой странице. Дата редакции указана вверху.</p>
 </section>
 
 <hr>
 
 <section id="en" lang="en">
 <h1>Yardlock (Двор в пробке) Privacy Policy</h1>
-<p class="meta">Effective November 15, 2026 (with the RuStore rating window). Applies to version 1.0.0 and newer.</p>
+<p class="meta">Applies to the RuStore and Google Play versions. Updated <time datetime="2026-12-22">22 December 2026</time>.</p>
 
 <h2>1. Who we are</h2>
-<p>The game “Yardlock” (in Russian “Двор в пробке”, the “Game”) is developed by an independent developer, an individual, under the pseudonym ANTIDOT (the “Developer”). For any questions about data, write to <a href="mailto:antidot529contact@gmail.com">antidot529contact@gmail.com</a>.</p>
+<p>Yardlock (Двор в пробке, the “Game”) is developed by an independent developer using the name ANTIDOT. For privacy questions, contact <a href="mailto:antidot529contact@gmail.com">antidot529contact@gmail.com</a>.</p>
 
 <div class="short">
 <p><strong>In short</strong></p>
 <ul>
-  <li>The Game requires no registration and creates no accounts.</li>
-  <li>The Developer runs no servers of their own. We do not receive your name, e-mail address, phone number, location, contacts, photos or other personal data.</li>
-  <li>Your game progress is stored only on your device.</li>
-  <li>The Game sends anonymous statistics through Yandex AppMetrica (how often and how long people play, which yards they give up on): section 5. You can turn it off in the Game’s settings (“Anonymous stats”).</li>
-  <li>The Game has optional rewarded ads (a video the player watches voluntarily to get energy), shown by Yandex Ads (the Yandex Advertising Network) through its library (SDK). For all players the mode restricting data collection from children (age restricted) is switched on, location access is off and the advertising ID is not requested.</li>
-  <li>The Game can remind you about itself with ordinary notifications: they are created on the device itself, at most once a day, and can be turned off in the Game’s settings (“Reminders”).</li>
-  <li>The Internet is used only for ads, the RuStore rating window and statistics. You can also play without it.</li>
-  <li>The rating window is shown by RuStore (RuStore SDK library): section 4.</li>
-  <li>There are no purchases for real money in the Game.</li>
+  <li>The Game has no accounts or real-money purchases. You can play offline.</li>
+  <li>Progress is saved on your device. Android may include it in a backup when that feature is enabled.</li>
+  <li>Yandex Ads provides videos for in-game rewards, and AppMetrica collects information about how the Game is used and how it performs. Section 5 explains how these services are enabled in each store version.</li>
 </ul>
 </div>
 
-<h2>2. Data stored on your device</h2>
-<p>To work, the Game saves in your device’s storage: completed yards and stars; the amount of energy; unlocked countries; settings (language, sound, vibration, hints, smoothness mode, whether statistics and reminders are on); the time of your last visit (for reminders and energy recovery). This data cannot identify you and stays on your device; of it, only the numbers listed in section 5 go into the anonymous statistics.</p>
-<p>If Android backup is enabled on your device, the system may store this data in your account (for example, Google) under its own rules. The Developer has no access to those copies.</p>
-<p>You can delete the data by uninstalling the Game or by tapping “Clear data” in Android settings (Apps, Yardlock, Storage).</p>
+<h2>2. Saved data, permissions and reminders</h2>
+<p>The device stores game progress, rewards, energy, garage contents, settings and the time the Game was last opened. Android may back up this data under its own rules. The Developer has no access to the backup.</p>
+<p>The Game uses internet and network-state access for ads, analytics and store reviews. It does not request access to location, contacts, the camera, the microphone or the Android advertising ID.</p>
+<p>The Game creates reminders on your device. On Android 13 and later, it needs notification permission to display them. You can turn reminders off in the Game or Android settings.</p>
 
-<h2>3. Permissions</h2>
-<p>The Game requests Internet access and network-state access (INTERNET, ACCESS_NETWORK_STATE), needed to load and show ads, for the RuStore rating window and to send the anonymous statistics. The Game does not access location, contacts, camera, microphone, files or the device advertising ID (that permission is disabled).</p>
-<p>On Android 13 and newer the Game asks once for permission to show notifications (POST_NOTIFICATIONS); it is needed only for the “The yard calls you to play” reminders (energy is full again, a new country is only a few stars away, you have not played for a while). The reminders are scheduled on the device by the phone itself, with no server and no data transfer; there is at most one a day, never at night, and if you stay away for long they stop. You can turn them off in the Game’s settings (“Reminders”) or in the system notification settings; the Game works the same without them.</p>
+<h2>3. Yandex Ads</h2>
+<p>You can choose to watch a video in exchange for an in-game reward, such as energy, an extra wheel spin or a doubled chest reward. The ad SDK may preload videos when ads are available in your version.</p>
+<p>To select, deliver and measure ads, Yandex Ads may receive your IP address, device and network information, and data about ad impressions and interactions. Saved game progress is not used for ad selection. In both versions, the SDK has age-restricted mode enabled, and location collection and use of the Android advertising ID are disabled. <a href="https://yandex.com/legal/confidential/en/">Yandex Privacy Policy</a>.</p>
 
-<h2>4. Advertising</h2>
-<p>4.1. The Game has optional rewarded ads: a video that a player watches only voluntarily (the “+” button by the energy counter) to get an in-game bonus (+3 energy). The button appears only when a video is ready. There are no forced ads.</p>
-<p>4.2. Ads are shown by “Yandex Ads” (the Yandex Advertising Network, Yandex) through its library (SDK). To show a video the library contacts Yandex servers and, like any advertising library, may receive technical information about the device and connection (for example IP address, device model, Android version, language, network type, ad impression and click events). According to Yandex documentation, the library by default does not collect your contacts, files, messages, photos, browsing history or precise location, and receives the device advertising ID only when the corresponding permission is granted (it is disabled in the Game). Data is sent over a secure connection (HTTPS). Yandex processes this information under its own rules; the Developer does not receive it. Yandex privacy policy: <a href="https://yandex.ru/legal/confidential/">yandex.ru/legal/confidential</a>.</p>
-<p>4.3. The Game is suitable for players of any age, so the ad library always runs in the mode that restricts data collection from children under 13 (age restricted); location access is off in it and the device advertising ID is not requested.</p>
-<p>4.4. The Game does not pass your progress, settings or any player data to the ad network.</p>
-<p>4.5. The “Rate the game” window is shown by the RuStore app through the RuStore SDK library; it appears rarely, after successful wins, and only if the RuStore app is installed on the device. The library communicates with the RuStore app on your device and may send technical information about its own operation to RuStore. You leave the rating and review in RuStore, not in the Game, and they are subject to RuStore rules. The Game does not pass your progress or settings to RuStore.</p>
+<h2>4. AppMetrica analytics</h2>
+<p>AppMetrica processes device and operating-system information, the IP address, technical identifiers, session information, performance data and crash reports. It may infer an approximate region from the IP address. Precise location and advertising identifier collection are disabled.</p>
+<p>The Game sends gameplay events to AppMetrica, such as launch, starting and finishing a yard, using hints, watching ads and interacting with reminders. The Developer uses this information to diagnose issues, improve levels and understand how people use the Game. RuStore and Google Play builds send analytics to separate AppMetrica projects. <a href="https://appmetrica.yandex.com/docs/en/data-security/google-data-safety">AppMetrica data collection information</a>.</p>
 
-<h2>5. Anonymous statistics</h2>
-<p>5.1. The Game sends anonymous statistics through the “Yandex AppMetrica” service (Yandex), so that the Developer can understand how often people open the Game, how long they play and which yards they give up on, and can improve the Game.</p>
-<p>5.2. What is sent. Technical information that AppMetrica collects by itself: a device identifier created by AppMetrica itself, the IP address (used to determine approximate geography), device model, Android version, language, Game version, time and length of sessions, crash reports. And game events: launching the Game (language, number of stars, smoothness mode); starting, winning, losing and leaving a yard (yard number, number of moves, duration, number of collisions, number of hints); restarting a yard; using a hint; opening the energy window; an ad shown and its result (watched to the end or not); finishing the tutorial; the answer to the notification permission request and opening the Game from a reminder; changes to settings. Events contain only numbers and short names.</p>
-<p>5.3. What is not sent. Your name, e-mail address, phone number, contacts, precise location (it is switched off), the device advertising ID (it is switched off), file contents, photos and messages.</p>
-<p>5.4. Yandex processes this information under its own rules: <a href="https://yandex.ru/legal/confidential/">yandex.ru/legal/confidential</a>. The Developer sees only summary reports and cannot tell from them who you are.</p>
-<p>5.5. The statistics are on by default. You can turn them off at any time: “Settings”, “Anonymous stats”. After that the Game sends nothing.</p>
+<h2>5. Ad and analytics settings</h2>
+<ul>
+  <li><strong>Google Play.</strong> The Game checks the current mobile network’s country code without using GPS. In the EEA, the United Kingdom and Switzerland, and when the country is unknown, ads and analytics are enabled after consent. The prompt covers both services. You can decline or reopen it in Settings → Privacy choices. If you withdraw consent, the Game stops making new ad requests and sending analytics. Outside these regions, ads and analytics are enabled by default.</li>
+  <li><strong>RuStore.</strong> Ads and analytics are available by default. You can turn analytics off in Settings.</li>
+</ul>
+<p>In both versions, the Anonymous stats switch controls analytics sending. You can keep playing after turning analytics off or choosing to skip a rewarded video.</p>
 
-<h2>6. Children</h2>
-<p>The Game is suitable for players of any age. We do not collect children’s personal data and do not pass it to third parties; the ad library runs for all players in the mode restricting data collection from children (section 4), and the anonymous statistics are collected without advertising IDs or location and can be turned off in the settings (section 5). If you are a parent or guardian and believe that a child’s data may have reached us, write to <a href="mailto:antidot529contact@gmail.com">antidot529contact@gmail.com</a>.</p>
+<h2>6. Reviews and sharing a garage card</h2>
+<p>The RuStore build uses the RuStore SDK for review prompts. The Google Play build uses Play In-App Review. If you submit a rating or review, the relevant store processes it under its own rules. <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+<p>When you share your garage, the Game creates an image in its local cache and passes the image and a link to the app you select in the Android share menu.</p>
 
-<h2>7. Purchases</h2>
-<p>There are no purchases for real money in the Game. Energy recovers over time or by watching optional ads.</p>
+<h2>7. Age audience</h2>
+<p>The Google Play version is intended for teens and adults. Both versions use the ad SDK’s age-restricted mode described in section 3. Parents and guardians can use the contact address in section 1 for questions about a child’s data.</p>
 
-<h2>8. Storage and deletion</h2>
-<p>The Game’s data is stored on your device until you uninstall the Game or clear its data. The statistics (section 5) are anonymous: the Developer cannot link them to a specific person. To stop data from being sent, turn them off in the settings or uninstall the Game; for deletion questions write to <a href="mailto:antidot529contact@gmail.com">antidot529contact@gmail.com</a>.</p>
+<h2>8. Retention and deletion</h2>
+<p>Game saves and settings remain on the device until you uninstall the Game or clear its data in Android settings. You can manage any backup copies separately in Android settings.</p>
+<p>Yandex processes ad and analytics data. Under its policy, it keeps personal information for as long as necessary for the purpose of processing or as required by law. AppMetrica servers may be located in the EU and Russia. <a href="https://yandex.com/legal/confidential/en/">Yandex retention policy</a> · <a href="https://appmetrica.yandex.com/docs/en/data-security/gdpr">AppMetrica data processing information</a>.</p>
+<p>For requests to access or delete data, email <a href="mailto:antidot529contact@gmail.com">antidot529contact@gmail.com</a>. Say that the request concerns Yardlock and indicate the store you used. If an external service processes the data, the Developer will help you find where to send the request. Turning off analytics or withdrawing consent stops the Game from sending the corresponding data going forward.</p>
 
-<h2>9. Contact</h2>
-<p>For questions about the processing of data, write to <a href="mailto:antidot529contact@gmail.com">antidot529contact@gmail.com</a>. We will reply within the time required by law.</p>
-
-<h2>10. Changes</h2>
-<p>We may update this policy. The current version is always available at this address, and its date is shown at the top.</p>
-
-<h2>11. Governing law</h2>
-<p>The laws of the Russian Federation apply to this policy.</p>
+<h2>9. Changes to this policy</h2>
+<p>The current policy is published here, with the revision date shown at the top.</p>
 </section>
 
 <footer>© ANTIDOT</footer>
